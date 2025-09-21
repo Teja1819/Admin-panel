@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "site": "betx-admin",
+    "public": "firebase",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
